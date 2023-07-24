@@ -1,0 +1,1 @@
+> 💡 This is a support guide for open content digital solutions to submit an application for digital public good recognition by the DPGA.
