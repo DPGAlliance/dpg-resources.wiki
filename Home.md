@@ -1,10 +1,20 @@
-Welcome, this is support documentation and guides for digital solutions that want to submit an application for digital public good recognition by the DPGA.
+<div align="center">
 
-> 📌 Every solution must go through the [FAQs](https://digital-public-goods.gitbook.io/frequently-asked-qs/) to understand the process of becoming a DPG and the [Guide Books](https://digital-public-goods.gitbook.io/knowledge-centre/) to learn how to fill in the application form for different solution categories.
+<img src="https://raw.githubusercontent.com/DPGAlliance/dpg-community/main/assets/dpg-badge.png" width="70" alt="Digital Public Goods Badge">
+
+# DPG Wiki
+
+Welcome! This is the support documentation and guides for digital solutions that want to submit an application for digital public good recognition by the DPGA. If you are not yet a recognized digital public good, you should consider applying. You can learn more about DPGs [here](https://digitalpublicgoods.net/digital-public-goods) or review the [eligibility requirements](https://digitalpublicgoods.net/submission-guide/) to get started.
+
+</div>
+
+---
 
 ### DPG Standard Indicators
-Please choose from the sidebar the specific indicator you're looking for:
 
+Once you're ready to begin your DPG application, kindly explore all the guides from start to finish following the chronological order of the DPG Standard indicators listed below. You can also choose from the sidebar the specific indicator you're looking for at any point in the process.
+
+- [0. General Information](https://github.com/DPGAlliance/dpg-resources/wiki/0.-General-Information)
 - [1. SDG Relevance](https://github.com/DPGAlliance/dpg-resources/wiki/1.-SDG-Relevance)
 - [2. Open Licensing](https://github.com/DPGAlliance/dpg-resources/wiki/2.-Open-Licensing)
 - [3. Clear Ownership](https://github.com/DPGAlliance/dpg-resources/wiki/3.-Clear-Ownership)
@@ -15,4 +25,3 @@ Please choose from the sidebar the specific indicator you're looking for:
 - [8. Open Standards & Best Practices](https://github.com/DPGAlliance/dpg-resources/wiki/8.-Open-Standards-&-Best-Practices)
 - [9. Do No Harm by Design](https://github.com/DPGAlliance/dpg-resources/wiki/9.-Do-No-Harm-by-Design)
 - [FAQs](https://github.com/DPGAlliance/dpg-resources/wiki/FAQs)
-
