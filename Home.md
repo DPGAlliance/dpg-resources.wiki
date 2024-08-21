@@ -12,7 +12,7 @@ Welcome! This is the support documentation for digital solutions that want to su
 
 ### DPG Standard Indicators
 
-Once you're ready to begin your DPG application, kindly explore all the guides from start to finish following the chronological order of the DPG Standard indicators listed below. You can also choose from the sidebar the specific indicator you're looking for at any point in the process.
+Once you're ready to begin your DPG application, kindly explore all the guides from start to finish following the chronological order of the DPG Standard indicators listed below. You can also choose from the sidebar the specific indicator you're looking for at any point in the process. Cheers!
 
 - [0. General Information](https://github.com/DPGAlliance/dpg-resources/wiki/0.-General-Information)
 - [1. SDG Relevance](https://github.com/DPGAlliance/dpg-resources/wiki/1.-SDG-Relevance)
@@ -24,4 +24,4 @@ Once you're ready to begin your DPG application, kindly explore all the guides f
 - [7. Privacy & Applicable Laws](https://github.com/DPGAlliance/dpg-resources/wiki/7.-Privacy-&-Applicable-Laws)
 - [8. Open Standards & Best Practices](https://github.com/DPGAlliance/dpg-resources/wiki/8.-Open-Standards-&-Best-Practices)
 - [9. Do No Harm by Design](https://github.com/DPGAlliance/dpg-resources/wiki/9.-Do-No-Harm-by-Design)
-- [FAQs](https://github.com/DPGAlliance/dpg-resources/wiki/FAQs)
+- [FAQs](https://digitalpublicgoods.net/digital-public-goods/faqs)
