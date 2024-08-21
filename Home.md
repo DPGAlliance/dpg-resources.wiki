@@ -24,4 +24,4 @@ Once you're ready to begin your DPG application, kindly explore all the guides f
 - [7. Privacy & Applicable Laws](https://github.com/DPGAlliance/dpg-resources/wiki/7.-Privacy-&-Applicable-Laws)
 - [8. Open Standards & Best Practices](https://github.com/DPGAlliance/dpg-resources/wiki/8.-Open-Standards-&-Best-Practices)
 - [9. Do No Harm by Design](https://github.com/DPGAlliance/dpg-resources/wiki/9.-Do-No-Harm-by-Design)
-- [FAQs](https://digitalpublicgoods.net/digital-public-goods/faqs)
+- [FAQs](https://github.com/DPGAlliance/dpg-resources/wiki/FAQs)
