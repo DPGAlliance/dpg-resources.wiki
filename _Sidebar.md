@@ -1,7 +1,0 @@
-- [Digital Public Goods Definition](https://digitalpublicgoods.net/digital-public-goods)
-- [DPG Community](http://digitalpublicgoods.net/community)
-- [DPG Standard](https://digitalpublicgoods.net/standard)
-- [DPG Registry](https://digitalpublicgoods.net/registry)
-- [DPG Submission Guide](https://digitalpublicgoods.net/submission-guide/)](https://digitalpublicgoods.net/submission-guide)
-- [DPG Eligibility Tool](https://digitalpublicgoods.net/eligibility/)](https://digitalpublicgoods.net/eligibility)
-- [DPG Public API](https://github.com/DPGAlliance/publicgoods-api)
