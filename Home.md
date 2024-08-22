@@ -25,3 +25,5 @@ Once you're ready to begin your DPG application, kindly explore all the guides f
 - [8. Open Standards & Best Practices](https://github.com/DPGAlliance/dpg-resources/wiki/8.-Open-Standards-&-Best-Practices)
 - [9. Do No Harm by Design](https://github.com/DPGAlliance/dpg-resources/wiki/9.-Do-No-Harm-by-Design)
 - [FAQs](https://github.com/DPGAlliance/dpg-resources/wiki/FAQs)
+
+![Types of Digital Public Goods](https://digitalpublicgoods.s3.ca-central-1.amazonaws.com/wp-content/uploads/2023/06/23195609/Screenshot-2023-06-23-at-15-55-36-DPGA-full-slide-template_June-2021.png)
