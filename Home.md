@@ -4,7 +4,7 @@
 
 # DPG Wiki
 
-Welcome! This is the support documentation for digital solutions that want to submit an application for digital public good recognition by the DPGA. If you are not yet a recognized digital public good, you should consider applying. You can learn more about DPGs [here](https://digitalpublicgoods.net/digital-public-goods) or review the [eligibility requirements](https://digitalpublicgoods.net/submission-guide/) to get started. If you're not sure you should apply yet, kindly [read this document](https://github.com/DPGAlliance/dpg-resources) for more general resources or use our [eligibility tool](https://digitalpublicgoods.net/eligibility) to quickly determine if your digital solution can be nominated as a DPG.
+Welcome! This is the support documentation for digital solutions that want to submit an application for digital public good recognition by the DPGA. You can learn more about DPGs [here](https://digitalpublicgoods.net/digital-public-goods) or review the [eligibility requirements](https://digitalpublicgoods.net/submission-guide/) to get started. If you're not sure you should apply yet, kindly [read this document](https://github.com/DPGAlliance/dpg-resources) for more general resources or use our [eligibility tool](https://digitalpublicgoods.net/eligibility) to quickly determine if your digital solution can be nominated as a DPG.
 
 </div>
 
