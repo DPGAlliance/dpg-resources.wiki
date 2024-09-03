@@ -4,4 +4,4 @@ Thanks for checking out the DPG Resources! We're excited to hear and learn from 
 - Add new content, templates, or resources.
 - Improve existing documentation or structure.
 
-Kindly read the [contributing guide](https://github.com/DPGAlliance/dpg-resources/blob/main/CONTRIBUTING.md) on the dpg-resources repository to learn how to propose changes to the [other guides and curated lists](https://github.com/DPGAlliance/dpg-resources/tree/main/docs). Thank you.
+Kindly read the [contributing guide](https://github.com/DPGAlliance/dpg-resources/blob/main/CONTRIBUTING.md) on the dpg-resources repository to learn how to propose changes to the [other guides and curated lists](https://github.com/DPGAlliance/dpg-resources/tree/main/docs). Thank you!
