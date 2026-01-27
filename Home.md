@@ -4,7 +4,7 @@
 
 # DPG Wiki
 
-Welcome! This is the support documentation for digital solutions that want to submit an application for digital public good recognition by the DPGA. You can learn more about DPGs [here](https://digitalpublicgoods.net/digital-public-goods) or review the [eligibility requirements](https://digitalpublicgoods.net/submission-guide/) to get started. If you're not sure you should apply yet, kindly [read this document](https://github.com/DPGAlliance/dpg-resources) for more general resources or use our [eligibility tool](https://digitalpublicgoods.net/eligibility) to quickly determine if your digital solution can be nominated as a DPG.
+Welcome! This is the support documentation for digital solutions seeking to apply for digital public good recognition from the DPGA. You can learn more about DPGs [here](https://digitalpublicgoods.net/digital-public-goods) or review the [eligibility requirements](https://digitalpublicgoods.net/submission-guide/) to get started. If you're not sure whether you should apply yet, kindly [read this document](https://github.com/DPGAlliance/dpg-resources) for general resources, or use our [eligibility tool](https://digitalpublicgoods.net/eligibility) to quickly determine whether your digital solution can be nominated as a DPG.
 
 </div>
 
@@ -28,4 +28,4 @@ All digital solutions will be reviewed by the Digital Public Goods Alliance’s 
 > [!NOTE]
 > Digital public good recognition applies solely to the core solution that applied for DPG recognition and only within the category (i.e., software, dataset, AI system, or content collection) under which it has been classified. There might be other eligibility requirements for each category. Please check the [general information](https://github.com/DPGAlliance/dpg-resources/wiki/0.-General-Information) before applying.
 
-![Types of Digital Public Goods](https://digitalpublicgoods.s3.ca-central-1.amazonaws.com/wp-content/uploads/2023/06/23195609/Screenshot-2023-06-23-at-15-55-36-DPGA-full-slide-template_June-2021.png)
+![DPG Categories](https://github.com/DPGAlliance/dpg-resources/blob/main/docs/assets/dpg-categories.png?raw=true)
