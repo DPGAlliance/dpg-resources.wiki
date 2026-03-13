@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/DPGAlliance/dpg-resources/blob/main/docs/assets/dpg-badge.png?raw=true" width="80" alt="Digital Public Goods Badge">
+<img src="https://github.com/DPGAlliance/dpg-resources/blob/main/docs/assets/dpg-badge/dpg-badge.png?raw=true" width="80" alt="Digital Public Goods Badge">
 
 # DPG Wiki
 
