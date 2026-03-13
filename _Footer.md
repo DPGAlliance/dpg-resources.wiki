@@ -3,5 +3,5 @@
 <br />
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/DPGAlliance/dpg-resources/main/docs/assets/dpg-badge.png" width="60" alt="Digital Public Goods Badge">
+<img src="https://raw.githubusercontent.com/DPGAlliance/dpg-resources/main/docs/assets/dpg-badge/dpg-badge.png" width="60" alt="Digital Public Goods Badge">
 </div>
