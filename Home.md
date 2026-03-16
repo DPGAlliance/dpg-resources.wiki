@@ -22,7 +22,7 @@ All digital solutions will be reviewed by the Digital Public Goods Alliance’s 
 - [5. Documentation](https://github.com/DPGAlliance/dpg-resources/wiki/5.-Documentation)
 - [6. Mechanism for Extracting Data](https://github.com/DPGAlliance/dpg-resources/wiki/6.-Mechanism-for-Extracting-Data)
 - [7. Privacy & Applicable Laws](https://github.com/DPGAlliance/dpg-resources/wiki/7.-Privacy-&-Applicable-Laws)
-- [8. Open Standards & Best Practices](https://github.com/DPGAlliance/dpg-resources/wiki/8.-Open-Standards-&-Best-Practices)
+- [8. Standards & Best Practices](https://github.com/DPGAlliance/dpg-resources/wiki/8.-Standards-&-Best-Practices)
 - [9. Do No Harm by Design](https://github.com/DPGAlliance/dpg-resources/wiki/9.-Do-No-Harm-by-Design)
 
 > [!NOTE]
